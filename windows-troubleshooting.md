@@ -1,6 +1,6 @@
-#Windows Troubleshooting Guide
+# Windows Troubleshooting Guide
 
-##Introduction
+## Introduction
 
 This project documents common Windows computer problems and their basic troubleshooting steps.
 
@@ -16,7 +16,7 @@ This project documents common Windows computer problems and their basic troubles
 - Restart the computer.
 - Run the Windows Network Troubleshooter.
 
-##2. Computer Running Slowly
+## 2. Computer Running Slowly
 
 **Problem:** The computer takes too long to open programs.
 
@@ -27,7 +27,7 @@ This project documents common Windows computer problems and their basic troubles
 - Check available storage space.
 - Disable unnecessary startup applications.
 
-##3. Printer Not Working
+## 3. Printer Not Working
 
 **Problem:** The printer does not print documents.
 
@@ -39,7 +39,7 @@ This project documents common Windows computer problems and their basic troubles
 - Check the printer queue.
 - Restart the printer.
 
-##4. No Sound
+## 4. No Sound
 
 **Problem:** No sound comes from the computer.
 
@@ -50,7 +50,7 @@ This project documents common Windows computer problems and their basic troubles
 - Disconnect and reconnect headphones.
 - Restart the computer.
 
-##5. Outlook Not Opening
+## 5. Outlook Not Opening
 
 **Problem:** Microsoft Outlook does not open properly.
 
@@ -61,6 +61,6 @@ This project documents common Windows computer problems and their basic troubles
 - Check the internet connection.
 - Try opening Outlook in Safe Mode.
 
-##Conclusion
+## Conclusion
 
 This project demonstrates basic IT troubleshooting knowledge and technical documentation skills.
