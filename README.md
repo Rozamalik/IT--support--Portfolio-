@@ -1,10 +1,10 @@
 # IT-support-Portfolio-
-#About Me
+# About Me
 I am a BSc Computing graduate interested in IT Support, Helpdesk and Technical Support roles.
 
 This repository contains my beginner IT projects, troubleshooting documentation and technical learning.
 
-#Skills
+# Skills
 
 * Microsoft Office 365
 * Basic SQL
@@ -12,10 +12,10 @@ This repository contains my beginner IT projects, troubleshooting documentation 
 * IT Support Fundamentals
 * Technical Documentation
 
-#Projects
+# Projects
 
 Coming soon!
 
-#Career Goal
+# Career Goal
 
 To develop my technical skills and build a career in IT Support and IT Administration.
