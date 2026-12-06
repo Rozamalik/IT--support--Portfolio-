@@ -24,3 +24,26 @@ Pending investigation.
 ## Final Status
 
 Open
+
+## Ticket #002
+
+- Employee: Ahmed
+- Issue: Wi-Fi connected but no internet
+- Priority: High
+- Category: Network
+- Status: Resolved
+
+## Troubleshooting Steps
+
+1. Checked internet connection on other devices.
+2. Identified the network issue.
+3. Reconnected the laptop to Wi-Fi.
+4. Tested internet access.
+
+## Resolution
+
+Internet connection restored successfully.
+
+## Final Status
+
+Resolved
